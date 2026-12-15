@@ -1,4 +1,4 @@
-# FaceMorph — Facial Morphing and Biometric AI Evasion Research
+# FaceMorph — Facial Morphing and Biometric AI Evasion
 
 FaceMorph is an educational computer-vision project exploring how two photographs of the same person can be combined into a new synthetic facial image, and how facial-recognition systems respond to changes in that image.
 
